@@ -28,7 +28,7 @@ class PaymentService {
     String? contact,
   }) {
     var options = {
-      'key': 'rzp_test_SYJ8asJGXaWho8',
+      'key': const String.fromEnvironment('RAZORPAY_KEY', defaultValue: 'rzp_test_YOUR_KEY_HERE'),
       'amount': (amount * 100).toInt(),
       'name': name,
       'description': description,
